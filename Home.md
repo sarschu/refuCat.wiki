@@ -6,5 +6,5 @@ The GermaNet functionality is included via pygermanet:
 
 There you also find information on mongodb  
 `sudo apt-get install mongodb`  
-sudo pip install repoze.lru pygermanet`  
-mongod --dbpath ./mongodb`  
+`sudo pip install repoze.lru pygermanet`  
+`mongod --dbpath ./mongodb`  
